@@ -6,7 +6,6 @@
 
 <div align="center">ㅤㅤㅤㅤ
 
-  Hey so please read this [doc](https://docs.google.com/document/d/1xyQKaJMk572q85EjMQB2vKVMlEApbjXd7PjgoIRTkck/edit?tab=t.0) and avoid interacting w these ppl for your own good 
   
   and check if u follow them on any acc u have! it's better to block them.
   
