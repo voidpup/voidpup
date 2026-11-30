@@ -7,7 +7,6 @@
 <div align="center">ㅤㅤㅤㅤ
 
   
-  and check if u follow them on any acc u have! it's better to block them.
   
 <img src="https://github.com/voidpup/voidpup/blob/9820df00320f5f0d29053a15eff409a69ec02245/Captura%20de%20pantalla%202026-10-28%20190827.png" width="550">ㅤ 
 
