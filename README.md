@@ -33,7 +33,7 @@ ${\color{#e2d7c2}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#e2d7c2}\
 
 <summary>${\color{#d392b6}\textsf{ ̣　　𓈒　𝕋𝗂𝒕ᥣ𝖾𝒔 :𝟯   𓏼˚𐑂}}$</summary>
 
-<sub>As ponytownn's [Climber](https://github.com/pt-heavyfictkin)</sub>
+
 
 <sub>As Ponytown's [77noli](https://github.com/pt-ship-nominations) w my bf!</sub>
 
@@ -43,12 +43,14 @@ ${\color{#e2d7c2}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#e2d7c2}\
 
 <sub>On the [naughty list](https://github.com/PT-OF-CHRISTMAS)</sub>
 
-<sub>As [Ponytown's 007n7](https://github.com/pt-fashion)</sub>
+<sub>As [Ponytown's 007n7](https://github.com/pt-fashion) (old user puphacker)</sub>
 
-<sub>As [Ponytown's Netzach](https://github.com/pt-nominations)</sub>
+<sub>As [Ponytown's Netzach](https://github.com/pt-nominations) (old user puphacker)</sub>
 
-<sub>As [Ponytown's 007n7](https://github.com/pt-hall-of-media)</sub>
+<sub>As [Ponytown's 007n7](https://github.com/pt-hall-of-media) (old user puphacker)</sub>
 
-<sub>On [Prettiest ponies](https://github.com/pt-walk-of-fame)</sub>
+<sub>On [Prettiest ponies](https://github.com/pt-walk-of-fame) (old user puphacker)</sub>
+
+<sub>As ponytownn's [Climber](https://github.com/pt-heavyfictkin) (old user puphacker)</sub>
 
 </details>
