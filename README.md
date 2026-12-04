@@ -27,3 +27,28 @@ ${\color{#e2d7c2}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#e2d7c2}\
 <a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072240.png" width="80"> 
 <a href="https://thevoidgod.straw.page/"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072244.png" width="80"> 
 <a href="https://en.pronouns.page/@voidpuppy"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072247.png" width="80"> 
+
+
+<details>
+
+<summary>${\color{#d392b6}\textsf{ ̣　　𓈒　𝕋𝗂𝒕ᥣ𝖾𝒔 :𝟯   𓏼˚𐑂}}$</summary>
+
+<sub>As ponytownn's [Climber](https://github.com/pt-heavyfictkin)</sub>
+
+<sub>As Ponytown's [77noli](https://github.com/pt-ship-nominations) w my bf!</sub>
+
+<sub>As [Noli fictkin/hvykin](https://github.com/pt-everypony)</sub>
+
+<sub>As [Ponytown's Noli & 007n7 couple](https://github.com/pt-everypony) w my bf! </sub>
+
+<sub>On the [naughty list](https://github.com/PT-OF-CHRISTMAS)</sub>
+
+<sub>As [Ponytown's 007n7](https://github.com/pt-fashion)</sub>
+
+<sub>As [Ponytown's Netzach](https://github.com/pt-nominations)</sub>
+
+<sub>As [Ponytown's 007n7](https://github.com/pt-hall-of-media)</sub>
+
+<sub>On [Prettiest ponies](https://github.com/pt-walk-of-fame)</sub>
+
+</details>
