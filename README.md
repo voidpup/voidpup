@@ -24,9 +24,8 @@ ${\color{#9a616c}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#9a616c}\
 
   ${\color{#394c56}\textsf{Plsss color my tree}}$ [right here,](https://colormytree.me/2026/01M8X6P2JBD2AW4GTY0RNZ0N5Q) ${\color{#394c56}\textsf{tysm 🙂 !!!}}$
 
-<a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072240.png" width="80"> 
-<a href="https://thevoidgod.straw.page/"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072244.png" width="80"> 
-<a href="https://en.pronouns.page/@voidpuppy"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072247.png" width="80">
+<a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/ttbok.webp"> <a href="https://thevoidgod.straw.page/"><img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/strww.webp" width="80"> 
+<a href="https://en.pronouns.page/@voidpuppy"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/prnpage.webp" width="80">
 
 <details>
 
