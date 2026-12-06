@@ -8,30 +8,17 @@
 
   
   
-<img src="https://github.com/voidpup/voidpup/blob/9820df00320f5f0d29053a15eff409a69ec02245/Captura%20de%20pantalla%202026-10-28%20190827.png" width="550">ㅤ 
+<img src="https://github.com/voidpup/voidpup/blob/b08c46a1121fddf8cf3eade4125774aff833886a/puppy%20lov.png" width="550">ㅤ 
 
-${\color{#d392b6}\textsf{I'm}}$ [his](https://github.com/0SEVN7) ${\color{#d392b6}\textsf{puppy}}$
+${\color{##6a505b}\textsf{I'm}}$ [his](https://github.com/0SEVN7) ${\color{#6a505b}\textsf{puppy}}$
 
 ㅤ
 
-${\color{#8a79ab}\textsf{ ࣪   ۫𓂅ㅤNoli}}$ ㅤㅤㅤ ${\color{#e6e9c7}\textsf{ou}}$ ㅤㅤㅤ ${\color{#8a79ab}\textsf{Mindy⠀⠀ྀི}}$
-
-${\color{#d392b6}\textsf{ ࣪⠀⠀𓏵⠀8teen}}$ ㅤㅤㅤ   ${\color{#e6e9c7}\textsf{Any ⬫ prns}}$  ㅤㅤㅤ ${\color{#d392b6}\textsf{Autistic⠀ ⌒₊}}$
-
-${\color{#dec5c0}\textsf{✧ㅤִ      O8/O9/26}}$ ㅤㅤ ${\color{#e6e9c7}\textsf{♡}}$  ㅤㅤㅤ ${\color{#dec5c0}\textsf{Takenㅤ. ౨౿}}$
-
-${\color{#e2d7c2}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#e2d7c2}\textsf{ㅤㅤNoli fictkinㅤ丶𐑞}}$
-
-  ${\color{#8a79ab}\textsf{Plsss color my tree}}$ [right here,](https://colormytree.me/2026/01M8X6P2JBD2AW4GTY0RNZ0N5Q) ${\color{#8a79ab}\textsf{tysm :-) !!!}}$
-
-<a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072240.png" width="80"> 
-<a href="https://thevoidgod.straw.page/"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072244.png" width="80"> 
-<a href="https://en.pronouns.page/@voidpuppy"> <img src="https://github.com/voidpup/voidpup/blob/2a6dc5143a688471762805eda0b0bf071171982c/Untitled77_20261028072247.png" width="80"> 
-
+WIPPPUHFUE
 
 <details>
 
-<summary>${\color{#d392b6}\textsf{ ̣　　𓈒　𝕋𝗂𝒕ᥣ𝖾𝒔 :𝟯   𓏼˚𐑂}}$</summary>
+<summary>${\color{#9e8781}\textsf{ ̣　　𓈒　𝕋𝗂𝒕ᥣ𝖾𝒔 :𝟯   𓏼˚𐑂}}$</summary>
 
 
 
