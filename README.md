@@ -24,7 +24,7 @@ ${\color{#9a616c}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#9a616c}\
 
   ${\color{#394c56}\textsf{Plsss color my tree}}$ [right here,](https://colormytree.me/2026/01M8X6P2JBD2AW4GTY0RNZ0N5Q) ${\color{#394c56}\textsf{tysm :-)) !!!}}$
 
-  ${\color{#9a616c}\textsf{Read rentry and straw to know more about me!}}$
+  ${\color{#9a616c}\textsf{Read rentry, straw or prns to know more about me!}}$
 
   ${\color{#9a616c}\textsf{And PLSSS sign my Atabook, you lovely person!!}}$
 
