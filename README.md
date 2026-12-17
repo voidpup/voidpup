@@ -6,13 +6,9 @@
 
 <div align="center">ㅤㅤㅤㅤ
 
-  
-  
 <img src="https://github.com/voidpup/voidpup/blob/b08c46a1121fddf8cf3eade4125774aff833886a/puppy%20lov.png" width="550">ㅤ 
 
 ${\color{#6a505b}\textsf{I'm}}$ [his](https://github.com/0SEVN7) ${\color{#6a505b}\textsf{puppy}}$
-
-ㅤ
 
 ${\color{#394c56}\textsf{ ࣪   ۫𓂅ㅤNoli}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{ou}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{Mindy⠀⠀ྀི}}$
 
