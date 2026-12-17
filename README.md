@@ -14,7 +14,7 @@ ${\color{#6a505b}\textsf{I'm}}$ [his](https://github.com/0SEVN7) ${\color{#6a505
 
 ㅤ
 
-${\color{#394c56}\textsf{ ࣪   ۫𓂅ㅤNoli}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{ou}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{Mindy⠀⠀ྀི}}$
+### ${\color{#394c56}\textsf{ ࣪   ۫𓂅ㅤNoli}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{ou}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{Mindy⠀⠀ྀི}}$
 
 ${\color{#99606c}\textsf{ ࣪⠀⠀𓏵⠀8teen}}$ ㅤㅤㅤ   ${\color{#99606c}\textsf{Any ⬫ prns}}$  ㅤㅤㅤ ${\color{#99606c}\textsf{Autistic⠀ ⌒₊}}$
 
