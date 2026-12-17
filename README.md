@@ -8,15 +8,13 @@
 
 <img src="https://github.com/voidpup/voidpup/blob/b08c46a1121fddf8cf3eade4125774aff833886a/puppy%20lov.png" width="550">ㅤ 
 
-${\color{#6a505b}\textsf{I'm}}$ [his](https://github.com/0SEVN7) ${\color{#6a505b}\textsf{puppy}}$
+${\color{#6a505b}\textsf{Taken by my}}$ [owner sevvy](https://github.com/0SEVN7) ${\color{#6a505b}\textsf{٩(ˊᗜˋ*)و}}$
 
 ${\color{#394c56}\textsf{ ࣪   ۫𓂅ㅤNoli}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{ou}}$ ㅤㅤㅤ ${\color{#394c56}\textsf{Mindy⠀⠀ྀི}}$
 
 ${\color{#99606c}\textsf{ ࣪⠀⠀𓏵⠀8teen}}$ ㅤㅤㅤ   ${\color{#99606c}\textsf{Any ⬫ prns}}$  ㅤㅤㅤ ${\color{#99606c}\textsf{Autistic⠀ ⌒₊}}$
 
-${\color{#654f5b}\textsf{✧ㅤִ      O9/sept/26}}$ ㅤㅤ ${\color{#654f5b}\textsf{♡}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{Takenㅤ. ౨౿}}$
-
-${\color{#9a616c}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#9a616c}\textsf{ㅤㅤNoli fictkinㅤ丶𐑞}}$
+${\color{#9a616c}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#9a616c}\textsf{ㅤㅤNoli hvy fictkinㅤ丶𐑞}}$
 
   ${\color{#394c56}\textsf{Plsss color my tree}}$ [right here,](https://colormytree.me/2026/01M8X6P2JBD2AW4GTY0RNZ0N5Q) ${\color{#394c56}\textsf{tysm :-)) !!!}}$
 
