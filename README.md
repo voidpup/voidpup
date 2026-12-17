@@ -6,7 +6,7 @@
 
 <div align="center">ㅤㅤㅤㅤ
 
-<img src="https://github.com/voidpup/voidpup/blob/b08c46a1121fddf8cf3eade4125774aff833886a/puppy%20lov.png" width="550">ㅤ 
+<img src="https://github.com/voidpup/voidpup/blob/b08c46a1121fddf8cf3eade4125774aff833886a/puppy%20lov.png" width="500">ㅤ 
 
 ${\color{#6a505b}\textsf{Taken by my}}$ [owner sevvy](https://github.com/0SEVN7) ${\color{#6a505b}\textsf{٩(ˊᗜˋ*)و}}$
 
@@ -16,9 +16,7 @@ ${\color{#99606c}\textsf{ ࣪⠀⠀𓏵⠀8teen}}$ ㅤㅤㅤ   ${\color{#99606c}
 
 ${\color{#9a616c}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#9a616c}\textsf{ㅤㅤNoli hvy fictkinㅤ丶𐑞}}$
 
-  ${\color{#394c56}\textsf{Plsss color my tree}}$ [right here,](https://colormytree.me/2026/01M8X6P2JBD2AW4GTY0RNZ0N5Q) ${\color{#394c56}\textsf{tysm :-)) !!!}}$
-
-  ${\color{#9a616c}\textsf{And PLSSS sign my Atabook, you lovely person!!}}$
+  ${\color{#9a616c}\textsf{PLSSS sign my Atabook, you lovely person!!}}$
 
 <a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/ttbok.webp" width="100"> <a href="https://rentry.co/void_puppy"> <img src="https://github.com/voidpup/voidpup/blob/f9d696e204813c81ab31384e28a01c1821b6effa/RENTRY.png" width="100"> <a href="https://thevoidgod.straw.page/"><img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/strww.webp" width="100"> 
 <a href="https://en.pronouns.page/@voidpuppy"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/prnpage.webp" width="100">
