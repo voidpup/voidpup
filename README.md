@@ -27,6 +27,8 @@ ${\color{#6a505b}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#6a505b}\
 
 
 
+<sub>As [Noli (Roblox) heavykin](https://github.com/SPECTERS-PUPPETS)</sub>
+
 <sub>As Ponytown's [77noli](https://github.com/pt-ship-nominations) w my bf!</sub>
 
 <sub>As Ponytown's [Noli fictkin](https://github.com/PonyTown-collective)</sub>
