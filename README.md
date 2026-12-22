@@ -29,6 +29,10 @@ ${\color{#6a505b}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#6a505b}\
 
 <sub>As Ponytown's [77noli](https://github.com/pt-ship-nominations) w my bf!</sub>
 
+<sub>As Ponytown's [Noli fictkin](https://github.com/PonyTown-collective)</sub>
+
+<sub>As one of Ponytown's [best couple](https://github.com/PonyTown-collective) w my bf!</sub>
+
 <sub>As [Noli fictkin/hvykin](https://github.com/pt-everypony)</sub>
 
 <sub>As Ponytown's [Noli & 007n7 couple](https://github.com/pt-everypony) w my bf! </sub>
