@@ -43,14 +43,14 @@ ${\color{#6a505b}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#6a505b}\
 
 <sub>As Ponytown's [007n7](https://github.com/pt-fashion) (old user puphacker)</sub>
 
-<sub>As Ponytown's [Netzach](https://github.com/pt-nominations) (old user puphacker)</sub>
+<sub>As Ponytown's [Netzach](https://github.com/pt-nominations)</sub>
 
-<sub>As Ponytown's [007n7](https://github.com/pt-hall-of-media) (old user puphacker)</sub>
+<sub>As Ponytown's [007n7](https://github.com/pt-hall-of-media)</sub>
 
-<sub>On [Prettiest ponies](https://github.com/pt-walk-of-fame) (old user puphacker)</sub>
+<sub>On [Prettiest ponies](https://github.com/pt-walk-of-fame)</sub>
 
-<sub>As Ponytownn's [Climber](https://github.com/pt-heavyfictkin) (old user puphacker)</sub>
+<sub>As Ponytownn's [Climber](https://github.com/pt-heavyfictkin)</sub>
 
-<sub>As Ponytown's [007n7](https://github.com/ponytown-nominations) (old user puphacker)</sub>
+<sub>As Ponytown's [007n7](https://github.com/ponytown-nominations)</sub>
 
 </details>
