@@ -22,7 +22,7 @@ ${\color{#6a505b}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#6a505b}\
 
   ${\color{#394c56}\textsf{PLSSS sign my Atabook, you lovely person!!}}$
 
-<a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/ttbok.webp" width="100"> <a href="https://rentry.co/void_puppy"> <img src="https://github.com/voidpup/voidpup/blob/f9d696e204813c81ab31384e28a01c1821b6effa/RENTRY.png" width="100"> <a href="https://thevoidgod.straw.page/"><img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/strww.webp" width="100"> 
+<a href="https://godofthevoid.atabook.org/"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/ttbok.webp" width="100"> <a href="https://rentry.co/void_puppy"> <img src="https://github.com/voidpup/voidpup/blob/f9d696e204813c81ab31384e28a01c1821b6effa/RENTRY.png" width="100"> 
 <a href="https://en.pronouns.page/@voidpuppy"> <img src="https://github.com/voidpup/voidpup/blob/5d1c68ce1970c17f0ca74db49a44ed7a71c14682/prnpage.webp" width="100">
 
 <details>
