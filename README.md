@@ -41,7 +41,7 @@ ${\color{#6a505b}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#6a505b}\
 
 <sub>On the [naughty list](https://github.com/PT-OF-CHRISTMAS)</sub>
 
-<sub>As Ponytown's [007n7](https://github.com/pt-fashion) (old user puphacker)</sub>
+<sub>As Ponytown's [007n7](https://github.com/pt-fashion)</sub>
 
 <sub>As Ponytown's [Netzach](https://github.com/pt-nominations)</sub>
 
