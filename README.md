@@ -6,6 +6,10 @@
 
 <div align="center">ㅤㅤㅤㅤ
 
+Favor de leer [esta straw en español](https://explicacionvoidpup.straw.page/), importante.
+
+Please read [this straw in english](https://explainingthis.straw.page/), it’s important.
+
 <img src="https://github.com/voidpup/voidpup/blob/b08c46a1121fddf8cf3eade4125774aff833886a/puppy%20lov.png" width="500">ㅤ 
 
 ${\color{#6a505b}\textsf{Taken by my}}$ [owner sevvy](https://github.com/0SEVN7) ${\color{#6a505b}\textsf{٩(ˊᗜˋ*)و}}$
