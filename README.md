@@ -26,6 +26,12 @@ ${\color{#6a505b}\textsf{ㅤㅤᰍ̼ㅤ ENG/ESP}}$ ㅤㅤㅤ  ${\color{#6a505b}\
 
 <summary>${\color{#99606c}\textsf{ 𝐌𝗒 𝖿αꭑ𝗂ᥣ𝗒 <𝟛 }}$</summary>
 
+  ㅤ
+
+  ㅤ
+
+${\color{#6a505b}\textsf{They are my family, and i lov them soooo much!!! tysm yall for the laughs,yall matter to me a lot :-3
+}}$
 <img src="https://github.com/voidpup/voidpup/blob/66b0ceac89abfc4642322b56c0b70eeb07c1ca41/Captura%20de%20pantalla%202026-12-30%20145655.png" width="400">ㅤ 
 
 <img src="https://github.com/voidpup/voidpup/blob/66b0ceac89abfc4642322b56c0b70eeb07c1ca41/Captura%20de%20pantalla%202026-12-30%20145815.png" width="400">ㅤ 
